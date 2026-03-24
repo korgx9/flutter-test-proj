@@ -1,0 +1,21 @@
+name: flut_test_proj
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  solid_lints: ^0.3.3
+
+flutter:
+  uses-material-design: true
